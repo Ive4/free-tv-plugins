@@ -1,0 +1,203 @@
+[
+  {
+    "adBlocker": true,
+    "antiCrawlerConfig": {
+      "captchaButton": "//form[contains(@action,'/captcha/verify')]//button[@type='submit']",
+      "captchaDetectType": 1,
+      "captchaDetectValue": "//form[contains(@action,'/captcha/verify')]",
+      "captchaImage": "//form[contains(@action,'/captcha/verify')]//img",
+      "captchaInput": "//input[@id='gate-answer']",
+      "captchaScript": "",
+      "captchaType": 1,
+      "enabled": true
+    },
+    "api": "9",
+    "baseURL": "https://www.mutedm.com",
+    "chapterMode": "xpath",
+    "chapterResult": "//a",
+    "chapterRoads": "//div[contains(@class,'episode-panel')]//div[contains(@class,'episode-list')]",
+    "hghubCatalog": {
+      "categories": [
+        {
+          "id": "anime",
+          "label": "日漫",
+          "url": "/category/20"
+        },
+        {
+          "id": "recent",
+          "label": "今日更新",
+          "url": "/new"
+        },
+        {
+          "id": "western",
+          "label": "美漫",
+          "url": "/category/24"
+        },
+        {
+          "id": "tokusatsu",
+          "label": "特摄",
+          "url": "/category/25"
+        }
+      ],
+      "coverPath": "//img[contains(@class,'cover-image')]",
+      "listPath": "//a[@class='video-card']",
+      "mode": "xpath",
+      "namePath": "//span[@class='video-card-title']",
+      "nextPath": "//a[@rel='next']",
+      "sourcePath": "."
+    },
+    "muliSources": true,
+    "name": "mutefun",
+    "referer": "",
+    "searchList": "//section[contains(@class,'search-results-section')]//a[contains(@class,'video-card')]",
+    "searchMode": "xpath",
+    "searchName": "//span[contains(@class,'video-card-title')]",
+    "searchResult": ".",
+    "searchURL": "https://www.mutedm.com/search?q=@keyword",
+    "type": "anime",
+    "useLegacyParser": false,
+    "useNativePlayer": true,
+    "usePost": false,
+    "useWebview": true,
+    "userAgent": "",
+    "version": "1.6"
+  },
+  {
+    "adBlocker": false,
+    "api": "9",
+    "baseURL": "https://ani.girigirilove.com",
+    "chapterApiConfig": {
+      "episodePage": {
+        "query": {
+          "key": "0",
+          "url": "@episodeUrl"
+        },
+        "url": "https://pl.girigirilove.com/addons/aplyer/atom.php"
+      },
+      "episodeSeparator": "#",
+      "fieldSeparator": "$",
+      "format": "delimited",
+      "request": {
+        "method": "GET",
+        "query": {
+          "vod_id": "@source"
+        },
+        "url": "https://m3u8.girigirilove.com/api.php/Vod/get_detail"
+      },
+      "roadEpisodesPath": "$.info.vod_play_url",
+      "roadNamesPath": "$.info.vod_play_from",
+      "roadSeparator": "$$$"
+    },
+    "chapterMode": "api",
+    "chapterResult": "",
+    "chapterRoads": "",
+    "hghubCatalog": {
+      "categories": [
+        {
+          "id": "all",
+          "label": "全部番剧",
+          "url": "https://m3u8.girigirilove.com/api.php/Vod/get_list?offset=@offset&limit=@limit"
+        },
+        {
+          "id": "year-2026",
+          "label": "2026 年",
+          "url": "https://m3u8.girigirilove.com/api.php/Vod/get_list?offset=@offset&limit=@limit&vod_year=2026"
+        },
+        {
+          "id": "year-2025",
+          "label": "2025 年",
+          "url": "https://m3u8.girigirilove.com/api.php/Vod/get_list?offset=@offset&limit=@limit&vod_year=2025"
+        }
+      ],
+      "coverPath": "$.vod_pic",
+      "listPath": "$.info.rows[*]",
+      "mode": "api",
+      "namePath": "$.vod_name",
+      "sourcePath": "$.vod_id",
+      "totalPath": "$.info.total"
+    },
+    "muliSources": true,
+    "name": "giriGiriLove",
+    "referer": "",
+    "searchApiConfig": {
+      "listPath": "$.info.rows[*]",
+      "namePath": "$.vod_name",
+      "request": {
+        "method": "GET",
+        "query": {
+          "limit": "24",
+          "offset": "0",
+          "vod_name": "@keyword"
+        },
+        "url": "https://m3u8.girigirilove.com/api.php/Vod/get_list"
+      },
+      "sourcePath": "$.vod_id",
+      "sourceTemplate": ""
+    },
+    "searchList": "",
+    "searchMode": "api",
+    "searchName": "",
+    "searchResult": "",
+    "searchURL": "",
+    "type": "anime",
+    "useLegacyParser": false,
+    "useNativePlayer": true,
+    "usePost": false,
+    "useWebview": true,
+    "userAgent": "",
+    "version": "2.7"
+  },
+  {
+    "adBlocker": true,
+    "api": "5",
+    "baseURL": "https://www.dcc3.com",
+    "chapterMode": "xpath",
+    "chapterResult": "//li/a",
+    "chapterRoads": "//div[@class='playlist']/div[@class='row']/ul",
+    "hghubCatalog": {
+      "categories": [
+        {
+          "id": "jp",
+          "label": "日本动漫",
+          "url": "/type/riman/"
+        },
+        {
+          "id": "cn",
+          "label": "国产动漫",
+          "url": "/type/guoman/"
+        },
+        {
+          "id": "western",
+          "label": "欧美动漫",
+          "url": "/type/oman/"
+        },
+        {
+          "id": "films",
+          "label": "动漫电影",
+          "url": "/type/dmfilm/"
+        }
+      ],
+      "coverAttribute": "data-original",
+      "coverPath": "//img",
+      "listPath": "//div[@class='main pt20 container']/ul/li",
+      "mode": "xpath",
+      "namePath": "//div[@class='txt']/a",
+      "nextPath": "//div[@class='page container']/a[@class='sj']/i[@class='iconfont icon-jiantouyou']/..",
+      "sourcePath": "//div[@class='txt']/a"
+    },
+    "muliSources": true,
+    "name": "MXdm",
+    "searchList": "//div[contains(@class, 'search')]/ul/li",
+    "searchMode": "xpath",
+    "searchName": "//h3/a",
+    "searchResult": "//h3/a",
+    "searchURL": "https://www.dcc3.com/search/?wd=@keyword",
+    "type": "anime",
+    "useLegacyParser": false,
+    "useNativePlayer": true,
+    "usePost": false,
+    "useWebview": true,
+    "userAgent": "",
+    "version": "2.4"
+  }
+]
