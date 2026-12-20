@@ -5,6 +5,10 @@
   "sources": [
     {
       "type": "hpp",
+      "url": "sources/hpp/manifest.json"
+    },
+    {
+      "type": "hpp",
       "url": "https://raw.githubusercontent.com/AlaricMa/hghub-plugins/dist/all.classify.json"
     },
     {
@@ -17,7 +21,10 @@
     },
     {
       "type": "hpp",
-      "url": "https://raw.githubusercontent.com/zyao929/hghub-huangguo/main/manifest.json"
+      "url": "https://raw.githubusercontent.com/zyao929/hghub-huangguo/main/manifest.json",
+      "include": [
+        "hghub.huangguo"
+      ]
     },
     {
       "type": "hpp",

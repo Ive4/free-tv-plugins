@@ -1,0 +1,13 @@
+{
+  "name": "FreeTV 自维护插件",
+  "description": "FreeTV 插件库自维护与修复的 HPP 插件",
+  "plugins": [
+    {
+      "id": "hghub.57duanju",
+      "name": "57短剧",
+      "version": "1.0.2",
+      "description": "57短剧：AI 成人短剧 / 吃瓜频道，连载、榜单、搜索与 HLS/MP4 播放。",
+      "url": "57duanju.js"
+    }
+  ]
+}
